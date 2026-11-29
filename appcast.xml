@@ -4,6 +4,16 @@
     <title>Accora for Mac</title>
     <link>https://github.com/toanhhg123/accora-releases</link>
     <item>
+      <title>Accora 0.10.7</title>
+      <pubDate>Sun, 29 Nov 2026 16:08:59 GMT</pubDate>
+      <sparkle:version>50</sparkle:version>
+      <sparkle:shortVersionString>0.10.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/toanhhg123/accora-releases/releases/tag/v0.10.7</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li><b>Saved Zalo templates:</b> select messages from a shared Zalo group and save them in Accora in the order you want to forward them.</li><li><b>Forwarding in batches:</b> choose recipients from eligible sending accounts, filter by Zalo tags, and save the batch size and delay for future sends. Native forwarding supports text, rich text, single photos, and files to personal chats.</li><li><b>Run history and delivery:</b> search and filter item-level results, check delivery receipts, and delete closed runs after confirmation. Accora records dispatch claims before sending and preserves uncertain results to prevent duplicate sends after interruption.</li><li><b>Existing templates and history:</b> Accora imports saved forwarding data and pacing into SQLite and retains a local copy of the original archive.</li><li><b>Friend synchronization:</b> support the verified Zalo chat bundle variants and show which accounts need attention.</li></ul>]]></description>
+      <enclosure url="https://github.com/toanhhg123/accora-releases/releases/download/v0.10.7/Accora-0.10.7-mac-universal.zip" sparkle:edSignature="tmoreFAUyc285tguoM8lWhr9J6hvTeCaEh9Ug0U7x7LkYjZZUukHmEApwqXRfOQgcm50JL+fh+GOdHtaMmxTAQ==" length="24127908" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Accora 0.10.6</title>
       <pubDate>Tue, 24 Nov 2026 16:30:39 GMT</pubDate>
       <sparkle:version>49</sparkle:version>
