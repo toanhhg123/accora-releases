@@ -4,6 +4,16 @@
     <title>Accora for Mac</title>
     <link>https://github.com/toanhhg123/accora-releases</link>
     <item>
+      <title>Accora 0.10.8</title>
+      <pubDate>Mon, 30 Nov 2026 11:50:44 GMT</pubDate>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>0.10.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/toanhhg123/accora-releases/releases/tag/v0.10.8</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li><b>Forward each template once per recipient.</b> If you select the same Zalo contact under several sending accounts, Accora assigns that contact to one of the selected accounts and continues the run.</li><li><b>Find forwarding history in the sidebar.</b> Open <b>Forwarding History</b> under <b>Logs &amp; History</b> to see batches, sending accounts and delivery results.</li><li><b>Preview templates with fewer steps.</b> Source access is visible for each account, messages use the full preview pane, and <b>Choose Recipients</b> stays in the footer.</li></ul>]]></description>
+      <enclosure url="https://github.com/toanhhg123/accora-releases/releases/download/v0.10.8/Accora-0.10.8-mac-universal.zip" sparkle:edSignature="5qk++BvnQEF8KFSX8m9wMhc4RMyCYDj9QrGD9/ic5nwINfBeqoFsdKb/QyN7DWqE8MLn1+5YR7QajXgfYcW9DA==" length="24121220" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Accora 0.10.7</title>
       <pubDate>Sun, 29 Nov 2026 16:08:59 GMT</pubDate>
       <sparkle:version>50</sparkle:version>
