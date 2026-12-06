@@ -4,6 +4,16 @@
     <title>Accora for Mac</title>
     <link>https://github.com/toanhhg123/accora-releases</link>
     <item>
+      <title>Accora 0.10.9</title>
+      <pubDate>Sun, 06 Dec 2026 16:12:01 GMT</pubDate>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>0.10.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/toanhhg123/accora-releases/releases/tag/v0.10.9</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li><b>Recover account sync through WebKit.</b> Accora can refresh an unusable saved session and verify the account before saving the replacement. Withdrawal continues to require a supported Zalo SDK contract.</li><li><b>Reduce work at startup.</b> Accora reuses verified profile contexts and cached avatars, checks only the proxy assigned to each account, and avoids rewriting the context until the account has been verified.</li><li><b>Diagnose account sync failures.</b> System Log identifies the stage that failed and links the saved-context attempt to the WebKit recovery. Signed-out accounts can return to the Zalo sign-in screen.</li></ul>]]></description>
+      <enclosure url="https://github.com/toanhhg123/accora-releases/releases/download/v0.10.9/Accora-0.10.9-mac-universal.zip" sparkle:edSignature="WuTZYrSEnRqZ2B1dstnebO1am2Fw/AKEfqMhwi+l24qUQpM92vPLfrOXoJuCbNJZtA0E2630Yc+cucFp5IuDBg==" length="24169394" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Accora 0.10.8</title>
       <pubDate>Mon, 30 Nov 2026 11:50:44 GMT</pubDate>
       <sparkle:version>51</sparkle:version>
