@@ -4,6 +4,16 @@
     <title>Accora for Mac</title>
     <link>https://github.com/toanhhg123/accora-releases</link>
     <item>
+      <title>Accora 0.10.10</title>
+      <pubDate>Mon, 07 Dec 2026 16:03:17 GMT</pubDate>
+      <sparkle:version>53</sparkle:version>
+      <sparkle:shortVersionString>0.10.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/toanhhg123/accora-releases/releases/tag/v0.10.10</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li><b>Fix loading sent invitations.</b> Accora recognizes the verified Zalo Web variant that caused some synchronized accounts to show a loading error in <b>Withdraw Invitations</b>. Previously rejected session contexts are checked again when Accora starts.</li></ul>]]></description>
+      <enclosure url="https://github.com/toanhhg123/accora-releases/releases/download/v0.10.10/Accora-0.10.10-mac-universal.zip" sparkle:edSignature="7OPNvdP6VkSTiF8JZ3xzMngPKAeJAu/rtSTyKPDw7UFnz79wBms69suP/9uq01Hz3JPdIokFGir8pXixYyWECA==" length="24170862" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Accora 0.10.9</title>
       <pubDate>Sun, 06 Dec 2026 16:12:01 GMT</pubDate>
       <sparkle:version>52</sparkle:version>
