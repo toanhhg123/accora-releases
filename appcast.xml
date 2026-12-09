@@ -4,6 +4,16 @@
     <title>Accora for Mac</title>
     <link>https://github.com/toanhhg123/accora-releases</link>
     <item>
+      <title>Accora 0.10.14</title>
+      <pubDate>Wed, 09 Dec 2026 19:29:41 GMT</pubDate>
+      <sparkle:version>57</sparkle:version>
+      <sparkle:shortVersionString>0.10.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/toanhhg123/accora-releases/releases/tag/v0.10.14</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li><b>Know when an account needs to sign in again.</b> When Zalo signs out an account, Accora sends a notification, at most once every 3 hours per account and not while you are viewing it. Clicking it opens the account&#x27;s login QR.</li><li><b>Watch proxy stability.</b> Every assigned proxy is checked every 10 minutes. The Proxy table and inspector show a stability grade for the last 24 hours, and Proxy → &quot;Đo độ ổn định proxy đã gán&quot; checks now.</li><li><b>Pause campaigns when the proxy IP changes.</b> If a proxy&#x27;s exit IP changes while its account is sending, that account&#x27;s campaign pauses with &quot;IP proxy đã đổi&quot;. Check the proxy, then press Tiếp tục. An IP that differs from the last check is only a warning.</li><li><b>New Session health page</b> (Công cụ → Sức khỏe phiên). For every account it shows the Zalo session state, the latest session check, cookie expiry, proxy, exit IP and stability. You can filter to the accounts that need attention.</li><li><b>Send a problem report in one click.</b> Help → &quot;Tạo gói báo lỗi…&quot; saves a ZIP with recent diagnostic logs and crash reports. Phone numbers, names, messages, cookies and tokens are removed. After an unexpected quit, Accora offers to create one.</li><li><b>Faster with large data.</b> The campaign list, Lịch sử gửi, Danh bạ, Nhật ký hệ thống and the group invite history read less and respond faster with large data.</li><li><b>Fix possible crashes:</b></li></ul>]]></description>
+      <enclosure url="https://github.com/toanhhg123/accora-releases/releases/download/v0.10.14/Accora-0.10.14-mac-universal.zip" sparkle:edSignature="frQ2SGsQfJ0vvNkDnK/ovvffEwiO7t6GeUppsg0w+yAx+vNchPAc/fgO+Q6r/Y9WAqHBw26UQMwM4NAEorlDAw==" length="24821092" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Accora 0.10.13</title>
       <pubDate>Wed, 09 Dec 2026 15:09:45 GMT</pubDate>
       <sparkle:version>56</sparkle:version>
