@@ -4,6 +4,16 @@
     <title>Accora for Mac</title>
     <link>https://github.com/toanhhg123/accora-releases</link>
     <item>
+      <title>Accora 0.10.13</title>
+      <pubDate>Wed, 09 Dec 2026 15:09:45 GMT</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>0.10.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/toanhhg123/accora-releases/releases/tag/v0.10.13</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li><b>Keep accounts signed in.</b> Accora no longer treats Zalo&#x27;s sign-in redirect as a sign-out. An account is signed out only when the Zalo login page stays for 12 seconds, and a signed-out account is still listed at the next launch so it can sign in again.</li><li><b>Keep idle sessions active.</b> A new &quot;Phiên Zalo&quot; setting in Settings → &quot;Chạy nền &amp; Thông báo&quot; (on by default) checks each idle signed-in account every 6, 12 or 24 hours. When a session cookie is close to expiry, or Zalo Web has not loaded for a week, Accora briefly loads it in the background, one account at a time and only on power by default. Checks pause when the Mac is hot or while a campaign runs; background browser loads also stop in Low Power Mode.</li><li><b>Explain remaining sign-outs.</b> The account popover shows when Zalo ended a session, and Settings warns when an assigned proxy&#x27;s exit IP has changed.</li><li><b>Fix a crash at launch</b> when a scheduled job&#x27;s run continued past midnight.</li></ul>]]></description>
+      <enclosure url="https://github.com/toanhhg123/accora-releases/releases/download/v0.10.13/Accora-0.10.13-mac-universal.zip" sparkle:edSignature="ScORPMm8zOQxdTNtMyi0P7cS3ldTDD2FfO0SvXyvQaTzhoTnPrYxiS7SylSeko5nuAyh8H7veLXeUUV8bneWDw==" length="24381490" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Accora 0.10.12</title>
       <pubDate>Tue, 08 Dec 2026 07:13:38 GMT</pubDate>
       <sparkle:version>55</sparkle:version>
