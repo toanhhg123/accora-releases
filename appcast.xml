@@ -4,6 +4,16 @@
     <title>Accora for Mac</title>
     <link>https://github.com/toanhhg123/accora-releases</link>
     <item>
+      <title>Accora 0.10.15</title>
+      <pubDate>Thu, 10 Dec 2026 09:57:32 GMT</pubDate>
+      <sparkle:version>58</sparkle:version>
+      <sparkle:shortVersionString>0.10.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/toanhhg123/accora-releases/releases/tag/v0.10.15</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li><b>Smoother scrolling in Danh bạ with very large lists.</b> Scrolling down page by page now continues from the last loaded row instead of counting from the top again, so deep pages load as fast as the first ones in every sort order. Jumping with the scrollbar works as before.</li><li><b>Faster withdrawal history.</b> Thu hồi lời mời → Lịch sử filters by status, searches and sorts by name without reading every record&#x27;s full details. Opening a record still shows the complete request and response.</li><li><b>More responsive withdrawals and group invites.</b> Saving withdrawal progress and creating a group invite run no longer block the window. While a group invite run is being created, the preview shows &quot;Đang tạo lượt gửi…&quot; and Back is unavailable until it finishes.</li></ul>]]></description>
+      <enclosure url="https://github.com/toanhhg123/accora-releases/releases/download/v0.10.15/Accora-0.10.15-mac-universal.zip" sparkle:edSignature="dVzOIbDtIRcFA+3JTkfbMw7K3JfH5Kcub0Vd3fDaihUIayvd47yduA5VVIP24FtZtBO311aORePi9TjsxvEeCw==" length="24873205" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Accora 0.10.14</title>
       <pubDate>Wed, 09 Dec 2026 19:29:41 GMT</pubDate>
       <sparkle:version>57</sparkle:version>
