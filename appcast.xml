@@ -5,12 +5,12 @@
     <link>https://github.com/toanhhg123/accora-releases</link>
     <item>
       <title>Accora 0.10.16</title>
-      <pubDate>Mon, 21 Dec 2026 02:31:53 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 02:35:36 GMT</pubDate>
       <sparkle:version>59</sparkle:version>
       <sparkle:shortVersionString>0.10.16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:fullReleaseNotesLink>https://github.com/toanhhg123/accora-releases/releases/tag/v0.10.16</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<ul><li><b>Nhập nhiều proxy no longer looks frozen.</b></li><li><b>Clearer Kiểm tra on the Proxy page.</b> It shows which proxy it is on. If other work blocks a check, it stops, explains why, and leaves the proxies&#x27; status unchanged.</li><li><b>Clear reasons when a proxy change has to wait.</b></li><li><b>Proxy changes work while a campaign is sending.</b> The campaign pauses briefly for the change. Afterwards Accora asks whether to continue the paused tasks. If the change is refused after tasks were paused, it asks the same and says the old connection is still in use.</li></ul>]]></description>
+      <description><![CDATA[<ul><li><b>Nhập nhiều proxy no longer looks frozen.</b> The window shows each step with a count, for example &quot;Đang kiểm tra kết nối proxy 4/20…&quot;, then applying and verifying the Zalo sessions. Replacement proxies are checked four at a time, before any task is paused. You can close the window with &quot;Đóng&quot;; the import continues and the Proxy page shows its progress.</li><li><b>Progress for Kiểm tra tất cả and Kiểm tra kết nối.</b> The page shows &quot;Đang kiểm tra proxy n/N&quot;. If other work blocks a check, it stops and explains why; the proxies not yet checked keep their status.</li><li><b>Clear reasons when a proxy change has to wait.</b> If another account task such as session sync or a data read is running, Accora waits up to 30 seconds and shows which account it is waiting for. If the task is still running, the message names the account instead of the old &quot;Đang áp dụng cấu hình. Vui lòng chờ.&quot;.</li><li><b>Proxy changes work while a campaign is sending.</b> Campaigns and withdrawals pause while the new connection is applied and verified. When every changed proxy verifies, Accora asks whether to continue them. If the change is refused before any connection changes, it asks the same and says the old connection is still in use. If some proxies fail verification, the paused tasks stay paused; press Kiểm tra kết nối on those proxies, then resume the tasks yourself.</li></ul>]]></description>
       <enclosure url="https://github.com/toanhhg123/accora-releases/releases/download/v0.10.16/Accora-0.10.16-mac-universal.zip" sparkle:edSignature="tI4fbwM8TBJSntZ/yXu5cNHRpDq/dFqJXHAdVXErT7m48jN09r/ocru3LkQmxMXPeWpJHKmY0HkrZdqQ7dqpCQ==" length="24945053" type="application/octet-stream"/>
     </item>
     <item>
