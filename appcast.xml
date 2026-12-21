@@ -5,12 +5,12 @@
     <link>https://github.com/toanhhg123/accora-releases</link>
     <item>
       <title>Accora 0.10.17</title>
-      <pubDate>Mon, 21 Dec 2026 02:44:50 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 02:46:05 GMT</pubDate>
       <sparkle:version>60</sparkle:version>
       <sparkle:shortVersionString>0.10.17</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:fullReleaseNotesLink>https://github.com/toanhhg123/accora-releases/releases/tag/v0.10.17</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<ul><li><b>Correct count while verifying Zalo sessions.</b> During Nhập nhiều proxy, the &quot;Đang xác minh phiên Zalo&quot; step now counts from 1/N to N/N like the other steps, instead of starting at 0.</li></ul>]]></description>
+      <description><![CDATA[<ul><li><b>Correct count while verifying Zalo sessions.</b> During Nhập nhiều proxy, the &quot;Đang xác minh phiên Zalo&quot; step now counts from 1/N to N/N like the other steps, instead of 0/N to N−1/N.</li></ul>]]></description>
       <enclosure url="https://github.com/toanhhg123/accora-releases/releases/download/v0.10.17/Accora-0.10.17-mac-universal.zip" sparkle:edSignature="4mqHcfOy5/Hsjm/kwysUFBXWHtiBfsdxWLYwbOLoVaOJSlLbLlQF08Xu5pho27bBC7k4/wCQq8W4YmZ0dxTxDw==" length="24944847" type="application/octet-stream"/>
     </item>
     <item>
