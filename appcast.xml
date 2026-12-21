@@ -4,6 +4,16 @@
     <title>Accora for Mac</title>
     <link>https://github.com/toanhhg123/accora-releases</link>
     <item>
+      <title>Accora 0.10.16</title>
+      <pubDate>Mon, 21 Dec 2026 02:31:53 GMT</pubDate>
+      <sparkle:version>59</sparkle:version>
+      <sparkle:shortVersionString>0.10.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/toanhhg123/accora-releases/releases/tag/v0.10.16</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li><b>Nhập nhiều proxy no longer looks frozen.</b></li><li><b>Clearer Kiểm tra on the Proxy page.</b> It shows which proxy it is on. If other work blocks a check, it stops, explains why, and leaves the proxies&#x27; status unchanged.</li><li><b>Clear reasons when a proxy change has to wait.</b></li><li><b>Proxy changes work while a campaign is sending.</b> The campaign pauses briefly for the change. Afterwards Accora asks whether to continue the paused tasks. If the change is refused after tasks were paused, it asks the same and says the old connection is still in use.</li></ul>]]></description>
+      <enclosure url="https://github.com/toanhhg123/accora-releases/releases/download/v0.10.16/Accora-0.10.16-mac-universal.zip" sparkle:edSignature="tI4fbwM8TBJSntZ/yXu5cNHRpDq/dFqJXHAdVXErT7m48jN09r/ocru3LkQmxMXPeWpJHKmY0HkrZdqQ7dqpCQ==" length="24945053" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Accora 0.10.15</title>
       <pubDate>Thu, 10 Dec 2026 09:57:32 GMT</pubDate>
       <sparkle:version>58</sparkle:version>
