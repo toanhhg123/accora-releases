@@ -4,6 +4,16 @@
     <title>Accora for Mac</title>
     <link>https://github.com/toanhhg123/accora-releases</link>
     <item>
+      <title>Accora 0.10.19</title>
+      <pubDate>Thu, 24 Dec 2026 17:25:06 GMT</pubDate>
+      <sparkle:version>62</sparkle:version>
+      <sparkle:shortVersionString>0.10.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/toanhhg123/accora-releases/releases/tag/v0.10.19</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li><b>Faster launch with a lot of data.</b> Accora read its whole database for damage before showing the window, which could take many seconds with a lot of stored data. The window now appears first, and the full check runs in the background. The first launch after updating from 0.10.14 or earlier can still take longer.</li><li><b>A warning when data may be damaged.</b> If Accora finds signs of damage, it asks you to quit completely and reopen it. The next launch then checks the whole database and can take longer. If damage is confirmed, Accora keeps the damaged file and starts with a new, empty database.</li><li><b>Launch times in System Log.</b> Accora records how long each launch takes, which helps when a launch is still slow.</li></ul>]]></description>
+      <enclosure url="https://github.com/toanhhg123/accora-releases/releases/download/v0.10.19/Accora-0.10.19-mac-universal.zip" sparkle:edSignature="A5MR1xG2KrRD4bhWYoLdyWZ1EtGiMN6yRi/6Nh6PjYiU6RB/BkZKd6Zujt4arEdmsDxtto2hpXAc8Uv/vrK+Dg==" length="25012052" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Accora 0.10.18</title>
       <pubDate>Thu, 24 Dec 2026 05:29:54 GMT</pubDate>
       <sparkle:version>61</sparkle:version>
