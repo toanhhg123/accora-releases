@@ -4,6 +4,16 @@
     <title>Accora for Mac</title>
     <link>https://github.com/toanhhg123/accora-releases</link>
     <item>
+      <title>Accora 0.10.18</title>
+      <pubDate>Thu, 24 Dec 2026 05:27:47 GMT</pubDate>
+      <sparkle:version>61</sparkle:version>
+      <sparkle:shortVersionString>0.10.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/toanhhg123/accora-releases/releases/tag/v0.10.18</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li><b>Resync an account after repairing its proxy.</b> &quot;Đồng bộ lại&quot; could do nothing when an account&#x27;s proxy was down at launch and repaired later; only restarting Accora helped. The button now starts the sync for these accounts.</li><li><b>See why a sync cannot start.</b> If &quot;Đồng bộ lại&quot; is refused, the account page briefly shows the reason and System Log records it. When the proxy is blocked, the page offers &quot;Quản lý proxy&quot;.</li><li><b>Sign in after changing a proxy.</b> An account that is not signed in keeps its &quot;Mở Zalo để đăng nhập&quot; button after its proxy changes.</li></ul>]]></description>
+      <enclosure url="https://github.com/toanhhg123/accora-releases/releases/download/v0.10.18/Accora-0.10.18-mac-universal.zip" sparkle:edSignature="hrBA+x6aK4Mmgne+AIZ+mgYM8TdwrJ3B1RrHfDFQRGjv4qzHtkoVnEZJxdtjs5T9ihSeh/WhYQcurl/65pIHBQ==" length="24964811" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Accora 0.10.17</title>
       <pubDate>Mon, 21 Dec 2026 02:46:05 GMT</pubDate>
       <sparkle:version>60</sparkle:version>
