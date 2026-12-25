@@ -4,6 +4,16 @@
     <title>Accora for Mac</title>
     <link>https://github.com/toanhhg123/accora-releases</link>
     <item>
+      <title>Accora 0.10.20</title>
+      <pubDate>Fri, 25 Dec 2026 13:56:03 GMT</pubDate>
+      <sparkle:version>63</sparkle:version>
+      <sparkle:shortVersionString>0.10.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/toanhhg123/accora-releases/releases/tag/v0.10.20</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li><b>Clear message when a proxy fails.</b> If an account cannot sync with Zalo through its proxy, its page now usually names the proxy and the likely cause, such as a refused login, instead of showing only a technical code.</li><li><b>Change the proxy from the account.</b> &quot;Đổi proxy…&quot; is on the error page and in the account&#x27;s right-click menu. The Tài khoản menu has &quot;Gán hoặc đổi proxy…&quot;. Accora suggests a working proxy that no account uses and lets you pick another. Return to the account afterwards and press &quot;Đồng bộ lại&quot; if its page asks for it.</li><li><b>Before you change a proxy.</b> The account&#x27;s exit IP address changes, and running campaigns and withdrawals pause on all accounts. Accora then asks whether to continue them.</li><li><b>Failed proxies are not suggested again.</b> A proxy that fails the connection check before it is assigned is marked as failed until a new check succeeds.</li><li><b>A notice when damaged data was replaced.</b> If Accora has to start with new, empty data because the old data is damaged, every page says so until you close the notice, and it can show the old file in Finder. Keep that file: Accora cannot restore data from it yet.</li></ul>]]></description>
+      <enclosure url="https://github.com/toanhhg123/accora-releases/releases/download/v0.10.20/Accora-0.10.20-mac-universal.zip" sparkle:edSignature="SuoCi9t/7ispsfP0FYZDnRvp9uRItY/dkWHbe6xMsR6jawBPIlW4uha2AkZ/bgfJo2QhxSMhAM5SYm6yq67ICw==" length="25120062" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Accora 0.10.19</title>
       <pubDate>Thu, 24 Dec 2026 17:25:06 GMT</pubDate>
       <sparkle:version>62</sparkle:version>
